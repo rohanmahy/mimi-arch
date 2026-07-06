@@ -46,7 +46,7 @@ protocols and how they work together to enable an overall messaging experience.
 Today, there are many providers of messaging functionality.  A provider
 typically provides the client software (e.g., a mobile app) and the servers that
 facilitate communications among clients.  The core function of MIMI is enabling
-users to have messaging interactions across message providers.
+users to have messaging interactions across messaging providers.
 
 This overall goal breaks down into several sub-goals:
 
@@ -56,7 +56,7 @@ This overall goal breaks down into several sub-goals:
 * Transport of protocol messages among providers
 
 In this document, we describe the high-level functions of these protocols, and
-how they work toegether to enable an overall messaging application.
+how they work together to enable an overall messaging application.
 
 # Conventions and Definitions
 
@@ -203,11 +203,11 @@ clients occur indirectly, via the servers for the clients' providers.
 
 # Room State
 
-A room represnts a messaging interaction among a specific set of clients, with a
-single _state_.  A major goal of the MIMI protocols is to syncrhonize the state
-of a room across all of the servers and clients participating in the room.
+A room represents a messaging interaction among a specific set of clients, with
+a single _state_.  A major goal of the MIMI protocols is to synchronize the
+state of a room across all of the servers and clients participating in the room.
 Changes to the room's state can be proposed by either clients or servers, though
-as dicussed in {{policy}}, one important aspect of the room's state is an
+as discussed in {{policy}}, one important aspect of the room's state is an
 authorization policy that determines which actors are allowed to make which
 changes.
 
